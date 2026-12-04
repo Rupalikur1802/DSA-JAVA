@@ -1,0 +1,217 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "longestodd",
+            "request": "launch",
+            "mainClass": "String.longestodd",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "kadanes",
+            "request": "launch",
+            "mainClass": "array.kadanes",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Quiz.Main",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "RotateArray",
+            "request": "launch",
+            "mainClass": "array.RotateArray",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "wordinreverse",
+            "request": "launch",
+            "mainClass": "String.wordinreverse",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "isomorphic",
+            "request": "launch",
+            "mainClass": "String.isomorphic",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "prefixlongest",
+            "request": "launch",
+            "mainClass": "String.prefixlongest",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "longest_subarray1",
+            "request": "launch",
+            "mainClass": "array.longest_subarray1",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "intersection",
+            "request": "launch",
+            "mainClass": "array.intersection",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "reverse",
+            "request": "launch",
+            "mainClass": "array.reverse",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Two_Sum",
+            "request": "launch",
+            "mainClass": "Hashing.Two_Sum",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "arrayfreq",
+            "request": "launch",
+            "mainClass": "Hashing.arrayfreq",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Two_Sum",
+            "request": "launch",
+            "mainClass": "array.Two_Sum",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "AnagramCheck",
+            "request": "launch",
+            "mainClass": "String.AnagramCheck",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "checkvowel",
+            "request": "launch",
+            "mainClass": "String.checkvowel",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "checkvowels",
+            "request": "launch",
+            "mainClass": "String.checkvowels",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "palindrome",
+            "request": "launch",
+            "mainClass": "String.palindrome",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "reverse",
+            "request": "launch",
+            "mainClass": "String.reverse",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "simple",
+            "request": "launch",
+            "mainClass": "practice.simple",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "removetail",
+            "request": "launch",
+            "mainClass": "LL.removetail",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "removehead",
+            "request": "launch",
+            "mainClass": "LL.removehead",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "create1",
+            "request": "launch",
+            "mainClass": "LL.create1",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "create",
+            "request": "launch",
+            "mainClass": "LL.create",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "LL.Main",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "LLBaisc",
+            "request": "launch",
+            "mainClass": "LL.LLBaisc",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "rotate_one",
+            "request": "launch",
+            "mainClass": "array.rotate_one",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "single_number",
+            "request": "launch",
+            "mainClass": "array.single_number",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Union",
+            "request": "launch",
+            "mainClass": "array.Union",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "duplicate",
+            "request": "launch",
+            "mainClass": "array.duplicate",
+            "projectName": "DSA_java_56647800"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
